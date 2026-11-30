@@ -6,12 +6,7 @@ takes over), and two neural emulators of the meltwater routing that differ in on
 mass conservation is **learned** (a penalty in the loss) or **built into the architecture**
 (flux-based outputs).
 
-**Origin of the project.** The physical core is inspired by a project I carried out in *classes
-préparatoires* (the French two-year intensive programme in mathematics and physics): a thermodynamic
-study of firn. I rewrote and extended that model in Python, and added the machine-learning part: the
-neural emulators, their training on cold climates, and their evaluation in closed loop inside the
-physical model.
-
+**Origin of the project.** The physical model (firn/physics.py, firn/heat.py, firn/forcing.py, firn/diagnostics.py) comes from a research project in *classes préparatoires (2020–2021)*, the French two-year intensive programme in mathematics and physics: a thermodynamic study of firn. In November 2026, I added the machine-learning part (emulators/, scripts/evaluate_emulators.py): the neural emulators, their training on cold climates and their closed-loop evaluation inside the physical model.
 **Results at a glance**
 
 - In the physical model, refreezing saturates at ~200 kg m⁻² yr⁻¹ (the winter cold content), then
@@ -249,5 +244,4 @@ results.md            closed-loop results table
 
 ## About this project
 
-The physical model is inspired by a thermodynamics project on firn from my *classes préparatoires*;
-the machine-learning part was added for this repository.
+The physical model (firn/) was written during my classes préparatoires; the machine-learning part (emulators/) was added in November 2026.
