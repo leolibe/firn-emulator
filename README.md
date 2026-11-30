@@ -1,5 +1,5 @@
 # Conservative neural emulation of a firn column near its meltwater tipping point
-
+![tests](https://github.com/leolibe/firn-emulator/actions/workflows/tests.yml/badge.svg)
 A small, fully reproducible study: a 1D physical model of Greenland firn that stores and refreezes
 meltwater, a warming experiment in which that storage capacity collapses (an ice slab forms and runoff
 takes over), and two neural emulators of the meltwater routing that differ in one thing only: whether
